@@ -1,4 +1,4 @@
-// Pitch a Game in One Line — make.fun entry ($2).
+// Pitch a Game in One Line — make.fun entry ($2, revised).
 // A battle royale over a single chair: 100 players, one chair,
 // one song that never ends — lose, and you stand forever.
 import { mkdirSync, writeFileSync } from "node:fs";
